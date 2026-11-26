@@ -57,7 +57,7 @@ clean: ## Remove build output
 # Deploy to the Axon EC2. deploy/install.sh is the single source of truth for the
 # port, timezone and site; these targets read the site from it.
 
-SERVER  ?= ubuntu@18.141.199.217
+SERVER  ?= ubuntu@52.221.119.242
 SSH_KEY ?= ~/.ssh/openclaw-key.pem
 SSH     := ssh -i $(SSH_KEY) $(SERVER)
 SITE    := $(shell sed -n 's/^SITE=//p' deploy/install.sh)
